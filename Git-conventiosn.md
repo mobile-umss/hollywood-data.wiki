@@ -1,4 +1,4 @@
-# Git conventions 
+
 
 ## For branches  use 
 git checkout -b "feature/4-build-postman-collection"
